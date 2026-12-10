@@ -1,0 +1,125 @@
+
+{
+  "site": {
+    "title": "የአንደኛ ዓመት ዩኒቨርሲቲ የትምህርት መድረክ",
+    "subtitle": "የዩኒቨርሲቲ የመማሪያ አካባቢዎ",
+    "description": "ለዩኒቨርሲቲ ተማሪዎች የተዘጋጀ የእንግሊዝኛና የአማርኛ የትምህርት መድረክ።",
+    "welcome": "ወደ ትምህርት ጉዞዎ እንኳን በደህና መጡ",
+    "footer": "የአንደኛ ዓመት የትምህርት መድረክ። መብቱ የተጠበቀ ነው።"
+  },
+  "navigation": {
+    "home": "መነሻ",
+    "subjects": "የትምህርት ዘርፎች",
+    "library": "የትምህርት ቤተ መጻሕፍት",
+    "about": "ስለ መድረኩ",
+    "resources": "የመማሪያ መርጃዎች",
+    "contact": "ያግኙን"
+  },
+  "language": {
+    "label": "ቋንቋ",
+    "english": "እንግሊዝኛ",
+    "amharic": "አማርኛ",
+    "select": "ቋንቋ ይምረጡ"
+  },
+  "reading": {
+    "label": "የንባብ ሁኔታ",
+    "englishOnly": "እንግሊዝኛ ብቻ",
+    "amharicOnly": "አማርኛ ብቻ",
+    "both": "ሁለቱንም ጎን ለጎን",
+    "englishHeading": "የእንግሊዝኛ ስሪት",
+    "amharicHeading": "የአማርኛ ስሪት"
+  },
+  "theme": {
+    "label": "የመልክ ቅንብር",
+    "light": "ቀላል መልክ",
+    "dark": "ጨለማ መልክ"
+  },
+  "search": {
+    "placeholder": "የትምህርት ይዘት ይፈልጉ...",
+    "noResults": "የተፈለገው ይዘት አልተገኘም።",
+    "clear": "ፍለጋውን አጽዳ"
+  },
+  "home": {
+    "heading": "የትምህርት መሠረትዎን ይገንቡ",
+    "description": "የዩኒቨርሲቲ ትምህርቶችን በተደራጀና በዝርዝር በቀረቡ የሁለት ቋንቋ የመማሪያ ይዘቶች ያጠኑ።",
+    "start": "የትምህርት ዘርፎችን ይመልከቱ",
+    "features": "የመድረኩ ባህሪያት"
+  },
+  "subjects": {
+    "heading": "የትምህርት ዘርፎች",
+    "description": "የትምህርት ትምህርቶችን ለመመልከት አንድ ዘርፍ ይምረጡ።",
+    "open": "የትምህርት ዘርፉን ክፈት",
+    "overview": "የትምህርት ዘርፉ አጠቃላይ መግለጫ",
+    "syllabus": "ይፋዊ የትምህርት ሥርዓተ ትምህርት",
+    "units": "የኮርስ ክፍሎች",
+    "lessons": "ትምህርቶች",
+    "objectives": "የመማር ዓላማዎች",
+    "references": "ማጣቀሻዎችና ምንጮች"
+  },
+  "lesson": {
+    "heading": "የትምህርት ክፍል",
+    "introduction": "መግቢያ",
+    "definition": "ትርጉም",
+    "explanation": "ዝርዝር ማብራሪያ",
+    "keyConcepts": "ዋና ዋና ጽንሰ ሐሳቦች",
+    "examples": "ምሳሌዎች",
+    "summary": "የትምህርቱ ማጠቃለያ",
+    "references": "ማጣቀሻዎች",
+    "previous": "ያለፈው ትምህርት",
+    "next": "ቀጣዩ ትምህርት",
+    "back": "ወደ ትምህርት ዘርፉ ተመለስ"
+  },
+  "library": {
+    "heading": "የትምህርት ቤተ መጻሕፍት",
+    "description": "የተደራጁ የመማሪያ ጽሑፎችንና ማጣቀሻዎችን ይመልከቱ።",
+    "books": "መጻሕፍት",
+    "documents": "ሰነዶች",
+    "articles": "የትምህርት ጽሑፎች",
+    "downloads": "ማውረጃዎች"
+  },
+  "features": {
+    "bilingual": "በእንግሊዝኛና በአማርኛ መማር",
+    "offline": "ከኢንተርኔት ውጭ ለመጠቀም ዝግጁ ይዘት",
+    "responsive": "ለሞባይል ተስማሚ ንድፍ",
+    "organized": "የተደራጀ የትምህርት መዋቅር",
+    "reading": "ተለዋዋጭ የንባብ ሁኔታዎች",
+    "progress": "የግል የትምህርት እድገት"
+  },
+  "common": {
+    "loading": "በመጫን ላይ...",
+    "save": "አስቀምጥ",
+    "cancel": "ሰርዝ",
+    "close": "ዝጋ",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "previous": "ቀዳሚ",
+    "print": "አትም",
+    "download": "አውርድ",
+    "languageChanged": "ቋንቋው በተሳካ ሁኔታ ተቀይሯል።",
+    "contentUnavailable": "ይህ ይዘት ገና አልተዘጋጀም።"
+  },
+  "academic": {
+    "course": "ኮርስ",
+    "department": "የትምህርት ክፍል",
+    "academicYear": "የትምህርት ዘመን",
+    "semester": "ሴሚስተር",
+    "creditHours": "የክሬዲት ሰዓታት",
+    "courseDescription": "የኮርሱ መግለጫ",
+    "generalObjectives": "አጠቃላይ ዓላማዎች",
+    "specificObjectives": "ዝርዝር ዓላማዎች",
+    "unit": "ክፍል",
+    "chapter": "ምዕራፍ",
+    "topic": "ርዕስ",
+    "subtopic": "ንዑስ ርዕስ",
+    "conclusion": "ማጠቃለያ",
+    "bibliography": "የመጻሕፍት ዝርዝር"
+  },
+  "sample": {
+    "title": "የትምህርት መማር መግቢያ",
+    "introduction": "የትምህርት መማር እውቀትን በሥርዓት የማግኘት፣ የመረዳት፣ የመተንተንና በተግባር የመጠቀም ሂደት ነው።",
+    "definition": "የትምህርት መማር ማለት በትምህርት ተቋም ውስጥ እውቀትን በተደራጀና በሥርዓት የማጥናት ሂደት ነው።",
+    "explanation": "ይህ ሂደት ንባብን፣ ምልከታን፣ ምርምርን፣ ሂሳዊ አስተሳሰብን፣ ውይይትንና ጽንሰ ሐሳቦችን በተግባር መጠቀምን ያካትታል።",
+    "keyConcepts": "እውቀት፣ ግንዛቤ፣ ትንተና፣ ምርምርና ተግባራዊ አተገባበር።",
+    "summary": "የትምህርት መማር በተደራጀ ጥናትና ምርመራ እውቀትንና ክህሎትን ያዳብራል።"
+  }
+}
