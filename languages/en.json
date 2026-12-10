@@ -1,0 +1,125 @@
+
+{
+  "site": {
+    "title": "Freshman Academic Platform",
+    "subtitle": "Your University Learning Environment",
+    "description": "A bilingual academic learning platform for university students.",
+    "welcome": "Welcome to Your Academic Journey",
+    "footer": "Freshman Academic Platform. All rights reserved."
+  },
+  "navigation": {
+    "home": "Home",
+    "subjects": "Subjects",
+    "library": "Academic Library",
+    "about": "About",
+    "resources": "Learning Resources",
+    "contact": "Contact"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "amharic": "Amharic",
+    "select": "Select Language"
+  },
+  "reading": {
+    "label": "Reading Mode",
+    "englishOnly": "English Only",
+    "amharicOnly": "Amharic Only",
+    "both": "Side by Side",
+    "englishHeading": "English Version",
+    "amharicHeading": "Amharic Version"
+  },
+  "theme": {
+    "label": "Appearance",
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  },
+  "search": {
+    "placeholder": "Search academic content...",
+    "noResults": "No matching content found.",
+    "clear": "Clear Search"
+  },
+  "home": {
+    "heading": "Build Your Academic Foundation",
+    "description": "Explore university subjects through structured, detailed, bilingual learning materials.",
+    "start": "Explore Subjects",
+    "features": "Platform Features"
+  },
+  "subjects": {
+    "heading": "Academic Subjects",
+    "description": "Choose a subject to explore its academic lessons.",
+    "open": "Open Subject",
+    "overview": "Subject Overview",
+    "syllabus": "Official Course Syllabus",
+    "units": "Course Units",
+    "lessons": "Lessons",
+    "objectives": "Learning Objectives",
+    "references": "References and Sources"
+  },
+  "lesson": {
+    "heading": "Academic Lesson",
+    "introduction": "Introduction",
+    "definition": "Definition",
+    "explanation": "Detailed Explanation",
+    "keyConcepts": "Key Concepts",
+    "examples": "Examples",
+    "summary": "Lesson Summary",
+    "references": "References",
+    "previous": "Previous Lesson",
+    "next": "Next Lesson",
+    "back": "Back to Subject"
+  },
+  "library": {
+    "heading": "Academic Library",
+    "description": "Explore organized learning materials and references.",
+    "books": "Books",
+    "documents": "Documents",
+    "articles": "Academic Articles",
+    "downloads": "Downloads"
+  },
+  "features": {
+    "bilingual": "English and Amharic learning",
+    "offline": "Offline-ready content",
+    "responsive": "Mobile-friendly design",
+    "organized": "Organized academic structure",
+    "reading": "Flexible reading modes",
+    "progress": "Personal learning progress"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "download": "Download",
+    "languageChanged": "Language changed successfully.",
+    "contentUnavailable": "This content is not available yet."
+  },
+  "academic": {
+    "course": "Course",
+    "department": "Department",
+    "academicYear": "Academic Year",
+    "semester": "Semester",
+    "creditHours": "Credit Hours",
+    "courseDescription": "Course Description",
+    "generalObjectives": "General Objectives",
+    "specificObjectives": "Specific Objectives",
+    "unit": "Unit",
+    "chapter": "Chapter",
+    "topic": "Topic",
+    "subtopic": "Subtopic",
+    "conclusion": "Conclusion",
+    "bibliography": "Bibliography"
+  },
+  "sample": {
+    "title": "Introduction to Academic Learning",
+    "introduction": "Academic learning is a structured process of acquiring, understanding, analyzing, and applying knowledge.",
+    "definition": "Academic learning refers to the systematic study of knowledge within an educational institution.",
+    "explanation": "It involves reading, observation, research, critical thinking, discussion, and the practical application of concepts.",
+    "keyConcepts": "Knowledge, understanding, analysis, research, and application.",
+    "summary": "Academic learning develops knowledge and skills through organized study and investigation."
+  }
+}
