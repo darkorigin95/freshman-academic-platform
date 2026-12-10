@@ -1,0 +1,479 @@
+
+/* =========================================================
+   FRESHMAN ACADEMIC PLATFORM
+   Bilingual English–Amharic Design System
+   File: assets/css/style.css
+========================================================= */
+
+:root {
+  --primary: #2457d6;
+  --primary-dark: #173d9b;
+  --secondary: #13a89e;
+  --accent: #f0a52b;
+
+  --bg: #f4f7fc;
+  --surface: #ffffff;
+  --surface-soft: #edf2fa;
+  --text: #202b3c;
+  --muted: #68758a;
+  --border: #dce3ee;
+
+  --success: #16834a;
+  --danger: #d43d48;
+
+  --shadow: 0 8px 28px rgba(25, 45, 80, .08);
+  --radius: 14px;
+
+  --font-en: Arial, Helvetica, sans-serif;
+  --font-am: "Noto Sans Ethiopic", "Nyala", sans-serif;
+
+  --page-width: 1200px;
+}
+
+[data-theme="dark"] {
+  --bg: #101827;
+  --surface: #192538;
+  --surface-soft: #223149;
+  --text: #edf3ff;
+  --muted: #aab8ce;
+  --border: #34435a;
+  --shadow: 0 8px 28px rgba(0, 0, 0, .25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-en);
+  line-height: 1.7;
+  transition: background .2s, color .2s;
+}
+
+body[data-language="am"] {
+  font-family: var(--font-am);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* HEADER */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.header-inner {
+  max-width: var(--page-width);
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* BUTTONS */
+
+.btn {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 9px 14px;
+  background: var(--surface);
+  color: var(--text);
+  transition: .2s;
+}
+
+.btn:hover {
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  color: white;
+}
+
+.btn.active,
+.btn[aria-pressed="true"] {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* PAGE LAYOUT */
+
+.container {
+  width: min(100% - 32px, var(--page-width));
+  margin: 24px auto;
+}
+
+.hero {
+  padding: 38px 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(120deg, #2457d6, #13a89e);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  margin-top: 0;
+  line-height: 1.3;
+}
+
+.hero p {
+  max-width: 750px;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+}
+
+.main-nav a {
+  padding: 8px 13px;
+  border-radius: 8px;
+  color: var(--text);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background: var(--surface-soft);
+  color: var(--primary);
+}
+
+/* TOOLBAR */
+
+.language-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.toolbar-label {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* SEARCH */
+
+.search-box {
+  width: 100%;
+  max-width: 450px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(36, 87, 214, .12);
+}
+
+/* CARDS */
+
+.card {
+  padding: 20px;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+/* BILINGUAL READING */
+
+.reading-area {
+  display: grid;
+  gap: 18px;
+}
+
+.reading-area.mode-side-by-side {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.reading-area.mode-en,
+.reading-area.mode-am {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.language-panel {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.language-panel h2 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.language-panel[lang="am"] {
+  font-family: var(--font-am);
+  line-height: 1.9;
+}
+
+.language-panel[lang="en"] {
+  font-family: var(--font-en);
+}
+
+.mode-en .language-panel[lang="am"],
+.mode-am .language-panel[lang="en"] {
+  display: none;
+}
+
+.mode-en .language-panel[lang="en"],
+.mode-am .language-panel[lang="am"] {
+  display: block;
+}
+
+/* ACADEMIC CONTENT */
+
+.academic-content {
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.academic-content h1,
+.academic-content h2,
+.academic-content h3 {
+  line-height: 1.4;
+  margin-top: 1.5em;
+}
+
+.academic-content ul,
+.academic-content ol {
+  padding-left: 28px;
+}
+
+.academic-content blockquote {
+  margin: 18px 0;
+  padding: 12px 18px;
+  border-left: 4px solid var(--secondary);
+  background: var(--surface-soft);
+  border-radius: 6px;
+}
+
+.academic-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+}
+
+.academic-content th,
+.academic-content td {
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+}
+
+.academic-content th {
+  background: var(--surface-soft);
+}
+
+/* AMHARIC TEXT */
+
+[lang="am"],
+.amharic-text {
+  font-family: var(--font-am);
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+/* STATUS */
+
+.status-message {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--muted);
+}
+
+.status-message.error {
+  color: var(--danger);
+}
+
+.status-message.success {
+  color: var(--success);
+}
+
+/* FOOTER */
+
+.site-footer {
+  margin-top: 45px;
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 760px) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .header-controls {
+    width: 100%;
+  }
+
+  .reading-area.mode-side-by-side {
+    grid-template-columns: 1fr;
+  }
+
+  .language-panel {
+    padding: 17px;
+  }
+
+  .hero {
+    padding: 26px 18px;
+  }
+
+  .container {
+    width: min(100% - 22px, var(--page-width));
+  }
+}
+
+@media (max-width: 420px) {
+  .btn {
+    padding: 8px 10px;
+    font-size: .88rem;
+  }
+
+  .language-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* PRINT */
+
+@media print {
+  .site-header,
+  .language-toolbar,
+  .main-nav,
+  .site-footer {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .reading-area {
+    display: block;
+  }
+
+  .language-panel {
+    display: block !important;
+    box-shadow: none;
+    border: none;
+    page-break-inside: avoid;
+  }
+}
